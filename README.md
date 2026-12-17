@@ -2,11 +2,11 @@
 
 **English** | [Español](README.es.md)
 
-I'm a data engineer with three years in consulting, building PySpark pipelines for banking and insurance clients. Most of my work now happens on the Databricks lakehouse, with declarative pipelines, Unity Catalog, Delta Lake and Auto Loader running on AWS.
+I'm a data engineer with three years in consulting. I build and optimise PySpark pipelines for a banking client, where I also worked on Databricks with declarative pipelines, Lakeflow Jobs and Unity Catalog on AWS. Before that I built an event-driven pipeline on AWS with Lambda, Glue and EventBridge.
 
 I enjoy the unglamorous parts that make data trustworthy: identity rules for sources that don't have keys, data quality checks that quarantine bad rows instead of silently dropping them, and lineage you can actually follow.
 
-<img src="assets/about.svg" width="100%" alt="About me as a SQL query. Name: Pablo Pérez. Role: Data Engineer at Accenture. Based in Seville, Spain. Experience: 3 years across NTT Data, Izertis and Accenture. Works with PySpark, Databricks, Delta Lake and AWS. Building the Madrid Real Estate Lakehouse. Learning Lakebase and MLOps on Databricks. Speaks Spanish and English.">
+<img src="assets/about.svg" width="100%" alt="About me as a SQL query. Name: Pablo Pérez. Role: Data Engineer at Accenture. Based in Seville, Spain. Experience: 3 years across NTT Data, Izertis and Accenture. Works with PySpark, Databricks, Delta Lake and AWS. Building the Madrid Real Estate Lakehouse. Learning RAG, LLM agents and MLOps on Databricks. Speaks Spanish and English.">
 
 ## Featured work
 
@@ -15,13 +15,13 @@ I enjoy the unglamorous parts that make data trustworthy: identity rules for sou
   <a href="https://github.com/PabloPerezTI/databricks-lakebase-tickets-app"><img src="assets/project-tickets.svg" width="49%" alt="Lakebase Tickets App: early prototype of a support ticket system on Databricks Apps and Lakebase"></a>
 </p>
 
-**[Madrid Real Estate Lakehouse](https://github.com/PabloPerezTI/real-estate-lakehouse)** is where I practise end-to-end platform work. It models about 21,000 real Madrid listings plus a stateful event simulator that lands price changes in S3. Bronze and silver run on Lakeflow Spark Declarative Pipelines and are governed in Unity Catalog, with a gold star schema coming next. The design notes explain each modelling decision, including the hash-derived property key for a source that has no natural one.
+**[Madrid Real Estate Lakehouse](https://github.com/PabloPerezTI/real-estate-lakehouse)** is where I practise end-to-end platform work. It loads about 21,000 real Madrid listings once and then ingests a stream of simulated portal events (price changes, new listings, withdrawals and property updates) that a stateful simulator lands in S3. Bronze and silver run on Lakeflow Spark Declarative Pipelines, with bad rows sent to quarantine tables instead of being dropped. Everything is deployed as code with Declarative Automation Bundles to separate dev and prod catalogs, and a Lakeflow Job runs the pipeline when new files arrive. A gold star schema with SCD2 history is next. The design notes explain each modelling decision, including the hash-derived property key for a source that has no natural one.
 
 **[Lakebase Tickets App](https://github.com/PabloPerezTI/databricks-lakebase-tickets-app)** is an early prototype of a support ticket system built to run as a Databricks App. The data layer is in place: a Flask service connects to Lakebase (managed Postgres) through a secret scope and picks up user identity from the app's forwarded headers. The ticket endpoints are next.
 
 ## Stack
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack by pipeline stage. Ingest: Auto Loader, AWS Glue, AWS Lambda, Amazon EventBridge, Apache Kafka. Process: PySpark, Spark SQL, Declarative Pipelines, Python, pandas. Store and govern: Delta Lake, Unity Catalog, Amazon S3, Snowflake, PostgreSQL. Orchestrate: Lakeflow Jobs, Apache Airflow, Asset Bundles, Docker, GitHub Actions. Serve: Amazon Athena, Amazon QuickSight, Databricks Apps, Flask.">
+<img src="assets/stack.svg" width="100%" alt="Tech stack by pipeline stage. Ingest: Auto Loader, AWS Glue, AWS Lambda, Amazon EventBridge. Process: PySpark, Spark SQL, Declarative Pipelines, Python. Store and govern: Delta Lake, Unity Catalog, Amazon S3, PostgreSQL. Orchestrate: Lakeflow Jobs, Asset Bundles, Apache Airflow. Serve: Amazon Athena, Amazon QuickSight, Databricks Apps, Flask.">
 
 ## Certifications
 
@@ -38,5 +38,3 @@ I enjoy the unglamorous parts that make data trustworthy: identity rules for sou
 ## Get in touch
 
 Happy to talk about lakehouse design, Databricks or anything data engineering. Email me at [pabloperezorti@gmail.com](mailto:pabloperezorti@gmail.com).
-
-Outside the day job I co-founded [Meritia](https://meritia.es), a small business that sells NFC review stands, which is where I learned to ship things end to end.
