@@ -57,11 +57,11 @@ CONTENT = {
                 ("Ingest", ["Auto Loader", "AWS Glue", "AWS Lambda", "Amazon EventBridge"]),
                 ("Process", ["PySpark", "Spark SQL", "Declarative Pipelines", "Python"]),
                 ("Store and govern", ["Delta Lake", "Unity Catalog", "Amazon S3", "PostgreSQL"]),
-                ("Orchestrate", ["Lakeflow Jobs", "Asset Bundles", "Apache Airflow"]),
+                ("Orchestrate", ["Lakeflow Jobs", "Asset Bundles", "GitHub Actions", "Apache Airflow"]),
                 ("Serve", ["Amazon Athena", "Amazon QuickSight", "Databricks Apps", "Flask"]),
             ],
             "title": "Tech stack grouped by pipeline stage",
-            "desc": "Ingest: Auto Loader, AWS Glue, Lambda, EventBridge. Process: PySpark, Spark SQL, Declarative Pipelines, Python. Store and govern: Delta Lake, Unity Catalog, S3, PostgreSQL. Orchestrate: Lakeflow Jobs, Asset Bundles, Airflow. Serve: Athena, QuickSight, Databricks Apps, Flask.",
+            "desc": "Ingest: Auto Loader, AWS Glue, Lambda, EventBridge. Process: PySpark, Spark SQL, Declarative Pipelines, Python. Store and govern: Delta Lake, Unity Catalog, S3, PostgreSQL. Orchestrate: Lakeflow Jobs, Asset Bundles, GitHub Actions, Airflow. Serve: Athena, QuickSight, Databricks Apps, Flask.",
         },
         "certs": {
             "items": [
@@ -130,11 +130,11 @@ CONTENT = {
                 ("Ingesta", ["Auto Loader", "AWS Glue", "AWS Lambda", "Amazon EventBridge"]),
                 ("Procesado", ["PySpark", "Spark SQL", "Declarative Pipelines", "Python"]),
                 ("Almacén y gobierno", ["Delta Lake", "Unity Catalog", "Amazon S3", "PostgreSQL"]),
-                ("Orquestación", ["Lakeflow Jobs", "Asset Bundles", "Apache Airflow"]),
+                ("Orquestación", ["Lakeflow Jobs", "Asset Bundles", "GitHub Actions", "Apache Airflow"]),
                 ("Consumo", ["Amazon Athena", "Amazon QuickSight", "Databricks Apps", "Flask"]),
             ],
             "title": "Stack técnico agrupado por fase del pipeline",
-            "desc": "Ingesta: Auto Loader, AWS Glue, Lambda, EventBridge. Procesado: PySpark, Spark SQL, Declarative Pipelines, Python. Almacén y gobierno: Delta Lake, Unity Catalog, S3, PostgreSQL. Orquestación: Lakeflow Jobs, Asset Bundles, Airflow. Consumo: Athena, QuickSight, Databricks Apps, Flask.",
+            "desc": "Ingesta: Auto Loader, AWS Glue, Lambda, EventBridge. Procesado: PySpark, Spark SQL, Declarative Pipelines, Python. Almacén y gobierno: Delta Lake, Unity Catalog, S3, PostgreSQL. Orquestación: Lakeflow Jobs, Asset Bundles, GitHub Actions, Airflow. Consumo: Athena, QuickSight, Databricks Apps, Flask.",
         },
         "certs": {
             "items": [
